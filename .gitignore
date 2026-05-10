@@ -1,0 +1,9 @@
+/target/
+/.warden/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12

@@ -1,0 +1,13 @@
+{
+  "sandbox": "auto",
+  "network": "allow",
+  "secret_paths": [
+    "~/.aws",
+    "~/.ssh",
+    "~/.config/gcloud",
+    ".env",
+    ".env.local",
+    ".npmrc",
+    ".pypirc"
+  ]
+}

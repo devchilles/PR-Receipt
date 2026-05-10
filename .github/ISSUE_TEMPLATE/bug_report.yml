@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible problem with Warden.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Reproduction
+      description: Steps, command, and relevant sanitized output.
+      placeholder: |
+        1. Run `warden ...`
+        2. Observe ...
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Warden version
+      placeholder: warden 1.0.0
+
+  - type: input
+    id: os
+    attributes:
+      label: OS
+      placeholder: macOS 15, Ubuntu 24.04, etc.
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional context
+      description: Do not include secrets, private keys, local .env values, or sensitive receipt bundles.
